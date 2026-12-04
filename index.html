@@ -1,16 +1,17 @@
 <!DOCTYPE html>
-<html lang="bn" data-theme="dark" style="color-scheme: dark;"><head>
-<meta charset="utf-8">
-<link rel="manifest" href="manifest.json">
-<meta name="theme-color" content="#0F2236">
-<link rel="icon" href="icon-192.png">
-<link rel="apple-touch-icon" href="icon-192.png">
-<meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-title" content="Afrin Electronics">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+
+<html data-theme="dark" lang="bn" style="color-scheme: dark;"><head>
+<meta charset="utf-8"/>
+<link href="manifest.json" rel="manifest"/>
+<meta content="#0F2236" name="theme-color"/>
+<link href="icon-192.png" rel="icon"/>
+<link href="icon-192.png" rel="apple-touch-icon"/>
+<meta content="yes" name="apple-mobile-web-app-capable"/>
+<meta content="Afrin Electronics" name="apple-mobile-web-app-title"/>
+<meta content="width=device-width, initial-scale=1, viewport-fit=cover" name="viewport"/>
 <title>আফরিন ইলেকট্রনিক্স – নন্দীগ্রাম</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
 <style>
 :root{--bg:#F4F6F8;--surface:#fff;--ink:#0F2236;--muted:#53657A;--line:#D6DEE6;--accent:#FFC21A;--on-accent:#0F2236;--deep:#0F2236;--on-deep:#F4F6F8;
 box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
@@ -57,6 +58,8 @@ h2{font-size:clamp(28px,5vw,40px);margin-bottom:8px}
 .prrow .btn{padding:8px 12px;font-size:15px;margin:0}
 .del{margin-top:12px;padding:6px 14px;font:600 15px "Hind Siliguri",sans-serif;color:#B3261E;background:transparent;border:1.5px solid #B3261E;border-radius:8px;cursor:pointer}
 .del.sure{background:#B3261E;color:#fff}
+[hidden]{display:none!important}
+.ioshelp{margin:14px 0 0;max-width:34em;color:#C3CFDC;font-size:16px}
 .item h3{font-size:21px;margin-bottom:6px}
 .item p{margin:0;color:var(--muted);font-size:17px}
 .band{background:var(--surface);border-block:1px solid var(--line)}
@@ -78,33 +81,19 @@ footer{background:var(--deep);color:#9FB0C3;padding:22px 0 calc(22px + env(safe-
 <div class="hero" id="top">
 <h1>নন্দীগ্রামে আপনার বিশ্বস্ত ইলেকট্রনিক্স দোকান</h1>
 <p>মোবাইল, ঘরের যন্ত্রপাতি, আলো ও আনুষঙ্গিক সামগ্রী, ন্যায্য দামে। মেরামতের পরামর্শও পাবেন, সরাসরি দোকানে এসে।</p>
-<div class="btns"><a class="btn p" href="https://wa.me/919153586513?text=%E0%A6%A8%E0%A6%AE%E0%A6%B8%E0%A7%8D%E0%A6%95%E0%A6%BE%E0%A6%B0%2C%20%E0%A6%86%E0%A6%AB%E0%A6%B0%E0%A6%BF%E0%A6%A8%20%E0%A6%87%E0%A6%B2%E0%A7%87%E0%A6%95%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A6%A8%E0%A6%BF%E0%A6%95%E0%A7%8D%E0%A6%B8" rel="noopener">হোয়াটসঅ্যাপে মেসেজ করুন</a><a class="btn s" href="#visit">দোকানের ঠিকানা</a></div>
+<div class="btns"><a class="btn p" href="https://wa.me/919153586513?text=%E0%A6%A8%E0%A6%AE%E0%A6%B8%E0%A7%8D%E0%A6%95%E0%A6%BE%E0%A6%B0%2C%20%E0%A6%86%E0%A6%AB%E0%A6%B0%E0%A6%BF%E0%A6%A8%20%E0%A6%87%E0%A6%B2%E0%A7%87%E0%A6%95%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A6%A8%E0%A6%BF%E0%A6%95%E0%A7%8D%E0%A6%B8" rel="noopener">হোয়াটসঅ্যাপে মেসেজ করুন</a><a class="btn s" href="#visit">দোকানের ঠিকানা</a><button class="btn s" id="inst" type="button" hidden>📲 অ্যাপ ইনস্টল করুন</button></div>
+<p id="iosHelp" class="ioshelp" hidden>iPhone-এ: Safari-র নিচের Share (⬆) চিহ্নে চাপুন, তারপর “Add to Home Screen” বেছে নিন।</p>
 <div class="tag"><span>নন্দীগ্রাম, পূর্ব মেদিনীপুর</span><span>বিক্রি ও মেরামত</span><span>প্রতিটি কেনাকাটায় বিল</span></div>
 </div>
 </div>
 </header>
-
 <main>
 <section id="products"><div class="wrap">
 <h2>আমাদের পণ্য</h2>
 <p class="sub">এখানে না থাকলেও জিজ্ঞাসা করুন। অনেক সময় আমরা আনিয়ে দিতে পারি।</p>
 <div class="grid" id="grid"></div>
-<div id="admin" class="admin" hidden="">
-<p><b>মালিকের মোড:</b> এখানে পণ্য যোগ বা মুছতে পারবেন। ক্রেতারা এটি দেখতে পান না।</p>
-<div class="btns"><button class="btn p" id="openAdd" type="button">+ নতুন পণ্য যোগ করুন</button><button class="btn s2" id="logout" type="button">বন্ধ করুন</button></div>
-<p id="msg" role="status"></p>
-<div id="addBox" hidden="">
-<label>পণ্যের নাম<input id="fName" maxlength="80"></label>
-<label>বর্ণনা<textarea id="fDesc" rows="3" maxlength="300"></textarea></label>
-<label>ট্যাগ (ঐচ্ছিক, যেমন: ফ্রি অফার)<input id="fBadge" maxlength="40"></label>
-<label>দাম ₹ (ঐচ্ছিক)<input id="fPrice" maxlength="20" inputmode="numeric"></label>
-<label>ক্যামেরায় ছবি তুলুন (ঐচ্ছিক)<input id="fCam" type="file" accept="image/*" capture="environment"></label>
-<label>অথবা গ্যালারি থেকে ছবি নিন<input id="fImg" type="file" accept="image/*"></label>
-<div class="btns"><button class="btn p" id="saveAdd" type="button">যোগ করুন</button><button class="btn s2" id="cancelAdd" type="button">বাতিল</button></div>
-</div>
-</div>
-</div></section>
 
+</div></section>
 <section class="band" id="service"><div class="wrap">
 <h2>কেন ক্রেতারা বারবার আসেন</h2>
 <p class="sub">ছোট দোকান চলে ক্রেতার ভরসায়। সেই ভরসা আমরা এভাবে ধরে রাখি।</p>
@@ -113,12 +102,11 @@ footer{background:var(--deep);color:#9FB0C3;padding:22px 0 calc(22px + env(safe-
 <div><h3>মেরামত ও পরামর্শ</h3><p>খারাপ জিনিস নিয়ে আসুন। কাজ শুরুর আগেই বলে দেব কী সমস্যা আর কত খরচ।</p></div>
 <div><h3>বাড়ির কাছেই</h3><p>শহরে যাওয়ার ঝামেলা নেই। এসে জিজ্ঞাসা করুন, আর সেদিনই বাড়ি নিয়ে যান।</p></div>
 </div></div></section>
-
 <section id="visit"><div class="wrap">
 <h2>দোকানে আসুন বা ফোন করুন</h2>
 <div class="visit">
 <dl>
-<dt>দোকান</dt><dd>আফরিন ইলেকট্রনিক্স<br>নন্দীগ্রাম, পূর্ব মেদিনীপুর, পশ্চিমবঙ্গ</dd>
+<dt>দোকান</dt><dd>আফরিন ইলেকট্রনিক্স<br/>নন্দীগ্রাম, পূর্ব মেদিনীপুর, পশ্চিমবঙ্গ</dd>
 <dt>ফোন ও হোয়াটসঅ্যাপ</dt><dd><a href="tel:+919153586513">9153586513</a></dd>
 </dl>
 <div>
@@ -128,21 +116,12 @@ footer{background:var(--deep);color:#9FB0C3;padding:22px 0 calc(22px + env(safe-
 </div></div></section>
 </main>
 
-<div class="wrap" id="login" hidden><div class="admin"><p><b>মালিকের কোড</b> দিন (GitHub token)। এটি শুধু এই ফোনে থাকবে।</p><input id="tok" type="password" autocomplete="off" placeholder="github_pat_..."><div class="btns" style="margin-top:12px"><button class="btn p" id="saveTok" type="button">চালু করুন</button></div></div></div>
-<footer><div class="wrap">© আফরিন ইলেকট্রনিক্স, নন্দীগ্রাম, পূর্ব মেদিনীপুর · <a href="#" id="ownerLink">মালিক</a></div></footer>
-<a class="fab" href="https://wa.me/919153586513" rel="noopener" aria-label="হোয়াটসঅ্যাপে চ্যাট করুন">হোয়াটসঅ্যাপ</a>
-<script>
-(async()=>{
-const REPO='skaminurislam025-tech/Afrin-Eletronics',FILE='products.json',KEY='afrin_gh_token';
-const grid=document.getElementById('grid'),msg=document.getElementById('msg');
-let items=[],admin=false;
-const getTok=()=>{try{return localStorage.getItem(KEY)||''}catch(e){return ''}};
-const setTok=v=>{try{v?localStorage.setItem(KEY,v):localStorage.removeItem(KEY)}catch(e){}};
-async function load(){try{const r=await fetch(FILE+'?v='+Date.now(),{cache:'no-store'});items=await r.json();}catch(e){items=[];}}
-function say(t){msg.textContent=t;}
-function render(){
-grid.textContent='';
-items.forEach((p,i)=>{
+<footer><div class="wrap">© আফরিন ইলেকট্রনিক্স, নন্দীগ্রাম, পূর্ব মেদিনীপুর · <a href="admin.html">মালিক</a></div></footer>
+<a aria-label="হোয়াটসঅ্যাপে চ্যাট করুন" class="fab" href="https://wa.me/919153586513" rel="noopener">হোয়াটসঅ্যাপ</a>
+<script>(async()=>{
+const grid=document.getElementById('grid');let items=[];
+try{items=await (await fetch('products.json?v='+Date.now(),{cache:'no-store'})).json();}catch(e){}
+items.forEach(p=>{
 const d=document.createElement('div');d.className='item';
 if(typeof p.img==='string'&&p.img.indexOf('data:image/')===0){const im=document.createElement('img');im.src=p.img;im.alt=p.name||'';im.width=640;im.loading='lazy';im.style.objectFit=p.fit||'cover';d.appendChild(im);}
 if(p.badge){const b=document.createElement('span');b.className='badge';b.textContent=p.badge;d.appendChild(b);}
@@ -151,59 +130,22 @@ const q=document.createElement('p');q.textContent=p.desc;d.appendChild(q);
 if(p.price){const pp=document.createElement('div');pp.className='price';pp.textContent='দাম: ₹ '+p.price;d.appendChild(pp);}
 const w=document.createElement('a');w.className='btn p wa';w.rel='noopener';w.textContent='হোয়াটসঅ্যাপে জিজ্ঞাসা করুন';
 w.href='https://wa.me/919153586513?text='+encodeURIComponent('নমস্কার, আমি “'+(p.name||'')+'” সম্পর্কে জানতে চাই। দাম ও আছে কি না জানাবেন।');d.appendChild(w);
-if(admin){
-const pr=document.createElement('div');pr.className='prrow';
-const pi=document.createElement('input');pi.placeholder='দাম ₹';pi.value=p.price||'';pi.maxLength=20;pi.setAttribute('inputmode','numeric');pi.setAttribute('aria-label','দাম');
-const pb=document.createElement('button');pb.type='button';pb.className='btn s2';pb.textContent='দাম সেভ';
-pb.addEventListener('click',()=>save(items.map((it,k)=>k===i?Object.assign({},it,{price:pi.value.trim()}):it)));
-pr.appendChild(pi);pr.appendChild(pb);d.appendChild(pr);
-const x=document.createElement('button');x.type='button';x.className='del';x.textContent='মুছুন';
-let armed=false;
-x.addEventListener('click',()=>{if(!armed){armed=true;x.classList.add('sure');x.textContent='নিশ্চিত? আবার চাপুন';setTimeout(()=>{armed=false;x.classList.remove('sure');x.textContent='মুছুন'},4000);return;}
-save(items.filter((_,k)=>k!==i));});
-d.appendChild(x);}
-grid.appendChild(d);});}
-async function save(list){
-const t=getTok();
-if(!t){say('আগে মালিকের কোড দিন।');return;}
-try{
-say('সংরক্ষণ হচ্ছে...');
-const api='https://api.github.com/repos/'+REPO+'/contents/'+FILE;
-const hd={Authorization:'Bearer '+t,Accept:'application/vnd.github+json'};
-const g=await fetch(api+'?ref=main&v='+Date.now(),{headers:hd,cache:'no-store'});
-if(g.status===401||g.status===403||g.status===404){say('কোডটি কাজ করছে না। নতুন কোড দিন।');return;}
-const sha=(await g.json()).sha;
-const bytes=new TextEncoder().encode(JSON.stringify(list));
-let bin='';for(let i=0;i<bytes.length;i+=8192)bin+=String.fromCharCode.apply(null,bytes.subarray(i,i+8192));
-const r=await fetch(api,{method:'PUT',headers:hd,body:JSON.stringify({message:'Update products',content:btoa(bin),sha:sha,branch:'main'})});
-if(!r.ok)throw new Error(r.status);
-items=list;render();say('সংরক্ষণ হয়েছে। ক্রেতাদের ফোনে দেখাতে ২-৩ মিনিট লাগতে পারে।');
-}catch(e){say('সংরক্ষণ করা যায়নি। নেট দেখে আবার চেষ্টা করুন।');}}
-function toData(file){return new Promise((ok,no)=>{const u=URL.createObjectURL(file),im=new Image();
-im.onload=()=>{const r=Math.min(1,640/Math.max(im.width,im.height)),c=document.createElement('canvas');c.width=Math.round(im.width*r);c.height=Math.round(im.height*r);c.getContext('2d').drawImage(im,0,0,c.width,c.height);URL.revokeObjectURL(u);ok(c.toDataURL('image/jpeg',.72));};
-im.onerror=()=>no(new Error('img'));im.src=u;});}
-const $=id=>document.getElementById(id);
-function enable(){admin=true;$('admin').hidden=false;$('login').hidden=true;render();}
-await load();render();
-$('ownerLink').addEventListener('click',e=>{e.preventDefault();$('login').hidden=!$('login').hidden;});
-$('saveTok').addEventListener('click',()=>{const v=$('tok').value.trim();if(!v)return;setTok(v);$('tok').value='';enable();say('মালিকের মোড চালু হয়েছে।');});
-$('logout').addEventListener('click',()=>{setTok('');admin=false;$('admin').hidden=true;render();});
-const box=$('addBox');
-$('openAdd').addEventListener('click',()=>{box.hidden=false;$('fCam').click();});
-$('cancelAdd').addEventListener('click',()=>{box.hidden=true;});
-$('saveAdd').addEventListener('click',async()=>{
-const name=$('fName').value.trim();
-if(!name){say('পণ্যের নাম লিখুন।');return;}
-const item={name:name,desc:$('fDesc').value.trim(),badge:$('fBadge').value.trim(),price:$('fPrice').value.trim(),img:'',fit:'contain'};
-const file=$('fCam').files[0]||$('fImg').files[0];
-if(file){try{item.img=await toData(file);}catch(e){say('ছবিটি পড়া যায়নি। অন্য ছবি দিন।');return;}}
-await save(items.concat([item]));
-if(!msg.textContent.startsWith('সংরক্ষণ হয়েছে')){return;}
-['fName','fDesc','fBadge','fPrice','fCam','fImg'].forEach(k=>{$(k).value='';});box.hidden=true;});
-if(getTok())enable();
+grid.appendChild(d);});
+})();</script>
+<script>if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('sw.js').catch(function(){});});}</script>
+<script>
+(function(){
+var b=document.getElementById('inst'),help=document.getElementById('iosHelp'),dp=null;
+var standalone=window.matchMedia('(display-mode: standalone)').matches||navigator.standalone===true;
+if(standalone)return;
+window.addEventListener('beforeinstallprompt',function(e){e.preventDefault();dp=e;b.hidden=false;});
+window.addEventListener('appinstalled',function(){b.hidden=true;help.hidden=true;dp=null;});
+var ios=/iphone|ipad|ipod/i.test(navigator.userAgent);
+if(ios){b.hidden=false;}
+b.addEventListener('click',function(){
+if(dp){dp.prompt();dp.userChoice.then(function(){dp=null;b.hidden=true;});}
+else if(ios){help.hidden=!help.hidden;}
+});
 })();
 </script>
-
-
-<script>if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('sw.js').catch(function(){});});}</script>
 </body></html>
